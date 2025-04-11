@@ -10,19 +10,24 @@ Please send me a message [on LinkedIn](https://www.linkedin.com/in/kenneth-mccle
 
 <details>
 <summary><b>Atlassian<b/></summary>
-https://github.com/KenMcClean/blog/wiki/Atlassian-Cloud-Authentication-With-Python
+[Authenticating Against Atlassian Cloud With Python](https://github.com/KenMcClean/blog/wiki/Atlassian-Cloud-Authentication-With-Python)
 </details>
 
+<details>
 # Confluence
 https://github.com/KenMcClean/blog/wiki/Create-Confluence-Pages-From-a-CSV-File
+</details>
 
+<details>
 # Discussion
 https://github.com/KenMcClean/blog/wiki/Epoch
+</details>
 
+<details>
 # Jira
   ## Jira Cloud
   ## Jira Server/Datacentre
   https://github.com/KenMcClean/blog/wiki/Calculate-the-storage-usage-of-a-Jira-DC-Project-or-Individual-Issue
 
-
+</details>
 
