@@ -20,6 +20,7 @@ https://github.com/KenMcClean/blog/wiki/Epoch
 # Jira
 ## Jira Cloud
 ## Jira Server/Datacentre
+https://github.com/KenMcClean/blog/wiki/Calculate-the-storage-usage-of-a-Jira-DC-Project-or-Individual-Issue
 
 
 
