@@ -19,7 +19,8 @@ Please send me a message [on LinkedIn](https://www.linkedin.com/in/kenneth-mccle
 
 <details>
 <summary><b>General Discussion</b></summary>
-https://github.com/KenMcClean/blog/wiki/Epoch
+<a href = "https://github.com/KenMcClean/blog/wiki/Epoch">Blog Post #1 - Epoch</a>
+
 </details>
 
 <details>
