@@ -37,4 +37,4 @@ print(response.text)
 </div>
 </div>
 </div>
-</div>]]>
+</div>
