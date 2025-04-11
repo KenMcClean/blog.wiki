@@ -9,7 +9,7 @@ Please send me a message [on LinkedIn](https://www.linkedin.com/in/kenneth-mccle
  - Ken
 
 <details>
-<summary># Atlassian</summary>
+<summary><b>Atlassian>b/></summary>
 https://github.com/KenMcClean/blog/wiki/Atlassian-Cloud-Authentication-With-Python
 </details>
 
