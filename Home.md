@@ -8,4 +8,17 @@ Please send me a message [on LinkedIn](https://www.linkedin.com/in/kenneth-mccle
 
  - Ken
 
-#expository #introduction
+# Atlassian
+https://github.com/KenMcClean/blog/wiki/Atlassian-Cloud-Authentication-With-Python
+
+# Confluence
+https://github.com/KenMcClean/blog/wiki/Create-Confluence-Pages-From-a-CSV-File
+
+# Discussion
+https://github.com/KenMcClean/blog/wiki/Epoch
+
+# Jira
+
+
+
+
