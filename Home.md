@@ -10,7 +10,7 @@ Please send me a message [on LinkedIn](https://www.linkedin.com/in/kenneth-mccle
 
 <details>
 <summary><b>Atlassian<b/></summary>
-[Authenticating Against Atlassian Cloud With Python](https://github.com/KenMcClean/blog/wiki/Atlassian-Cloud-Authentication-With-Python)
+<a href = "https://github.com/KenMcClean/blog/wiki/Atlassian-Cloud-Authentication-With-Python">Authenticating Against Atlassian Cloud With Python>/a>
 </details>
 
 <details>
@@ -19,7 +19,7 @@ https://github.com/KenMcClean/blog/wiki/Create-Confluence-Pages-From-a-CSV-File
 </details>
 
 <details>
-# Discussion
+<b>Discussion
 https://github.com/KenMcClean/blog/wiki/Epoch
 </details>
 
