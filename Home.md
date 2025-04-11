@@ -22,9 +22,8 @@ Please send me a message [on LinkedIn](https://www.linkedin.com/in/kenneth-mccle
 <a href = "https://github.com/KenMcClean/blog/wiki/Epoch">Blog Post #1 - Epoch</a>
 </details>
 
-
 <details>
-<summary>Jira (Cloud and On-Prem)</summary>
+<summary><brJira (Cloud and On-Prem)</b></summary>
 <details>
 <summary><b>Jira Cloud</b></summary>
 </details>
