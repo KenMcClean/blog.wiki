@@ -18,9 +18,9 @@ https://github.com/KenMcClean/blog/wiki/Create-Confluence-Pages-From-a-CSV-File
 https://github.com/KenMcClean/blog/wiki/Epoch
 
 # Jira
-## Jira Cloud
-## Jira Server/Datacentre
-https://github.com/KenMcClean/blog/wiki/Calculate-the-storage-usage-of-a-Jira-DC-Project-or-Individual-Issue
+  ## Jira Cloud
+  ## Jira Server/Datacentre
+  https://github.com/KenMcClean/blog/wiki/Calculate-the-storage-usage-of-a-Jira-DC-Project-or-Individual-Issue
 
 
 
