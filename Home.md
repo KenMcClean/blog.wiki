@@ -6,7 +6,7 @@ Below you'll find the categories of the pages, as I add them. I'm still figuring
 
 Please send me a message [on LinkedIn](https://www.linkedin.com/in/kenneth-mcclean-b66362102) if you have any questions.
 
- - Ken
+
 
 <details>
 <summary><b>Atlassian<b/></summary>
@@ -14,8 +14,9 @@ Please send me a message [on LinkedIn](https://www.linkedin.com/in/kenneth-mccle
 </details>
 
 <details>
-# Confluence
-https://github.com/KenMcClean/blog/wiki/Create-Confluence-Pages-From-a-CSV-File
+<summary><b>Confluence</b></summary>
+<a href = "https://github.com/KenMcClean/blog/wiki/Create-Confluence-Pages-From-a-CSV-File">Create Confluence Pages From a CSV With Python</a>
+
 </details>
 
 <details>
