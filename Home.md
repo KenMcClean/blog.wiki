@@ -4,7 +4,7 @@ My primary interests are Python, REST APIs, the Atlassian stack, and the ever-de
 
 To the left you'll find a sidebar with the links to blog posts as I create them.  I'm still figuring out a good way to organize and categorize the pages.
 
-Please send me a message on LinkedIn if you have any questions.
+Please send me a message [on LinkedIn](https://www.linkedin.com/in/kenneth-mcclean-b66362102) if you have any questions.
 
  - Ken
 
