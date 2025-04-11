@@ -10,7 +10,7 @@ Please send me a message [on LinkedIn](https://www.linkedin.com/in/kenneth-mccle
 
 <details>
 <summary><b>Atlassian<b/></summary>
-<a href = "https://github.com/KenMcClean/blog/wiki/Atlassian-Cloud-Authentication-With-Python"Authenticating Against Atlassian Cloud With Python</a>
+<a href = "https://github.com/KenMcClean/blog/wiki/Atlassian-Cloud-Authentication-With-Python">Authenticating Against Atlassian Cloud With Python</a>
 </details>
 
 <details>
