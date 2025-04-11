@@ -24,9 +24,9 @@ Please send me a message [on LinkedIn](https://www.linkedin.com/in/kenneth-mccle
 
 
 <details>
-<summary><h1>Jira (Cloud and On-Prem)<h1></summary>
+<summary>Jira (Cloud and On-Prem)</summary>
 <details>
-<summary><b><h2>Jira Cloud<h2></b></summary>
+<summary><b>Jira Cloud</b></summary>
 </details>
 <details>
 <summary><b>Jira Server/Datacentre</b></summary>
