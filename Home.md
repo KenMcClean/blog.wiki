@@ -8,3 +8,4 @@ Please send me a message [on LinkedIn](https://www.linkedin.com/in/kenneth-mccle
 
  - Ken
 
+#expository #introduction
