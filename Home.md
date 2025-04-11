@@ -31,7 +31,6 @@ Please send me a message [on LinkedIn](https://www.linkedin.com/in/kenneth-mccle
 <details>
 <b>Jira Server/Datacentre</b></summary>
 <a href = "https://github.com/KenMcClean/blog/wiki/Calculate-the-storage-usage-of-a-Jira-DC-Project-or-Individual-Issue">Calculate the Size of Attachments in a Jira Project or Issue</a>
-
 </details>
 </details>
 
