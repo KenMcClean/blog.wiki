@@ -1,1 +1,10 @@
-Welcome to the blog wiki!
+Hello and welcome to my blog and personal portfolio.  It used to be hosted on a dedicated Wordpress platform, but I gave that up for a number of reasons ([explained here](https://github.com/KenMcClean/blog/wiki/Epoch)).
+
+My primary interests are Python, REST APIs, the Atlassian stack, and the ever-devolving state of the internet.  I also occasionally throw in a recipe, because banana bread is universal.
+
+To the left you'll find a sidebar with the links to blog posts as I create them.  I'm still figuring out a good way to organize and categorize the pages.
+
+Please send me a message on LinkedIn if you have any questions.
+
+ - Ken
+
