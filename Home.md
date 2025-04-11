@@ -2,7 +2,7 @@ Hello and welcome to my blog and personal portfolio.  It used to be hosted on a 
 
 My primary interests are Python, REST APIs, the Atlassian stack, and the ever-devolving state of the internet.  I also occasionally throw in a recipe, because banana bread is universal.
 
-To the left you'll find a sidebar with the links to blog posts as I create them.  I'm still figuring out a good way to organize and categorize the pages.
+Below you'll find the categories of the pages, as I add them. I'm still figuring out a good way to organize and categorize everything.
 
 Please send me a message [on LinkedIn](https://www.linkedin.com/in/kenneth-mcclean-b66362102) if you have any questions.
 
