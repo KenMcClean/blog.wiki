@@ -7,7 +7,6 @@ Below you'll find the categories of the pages, as I add them. I'm still figuring
 Please send me a message [on LinkedIn](https://www.linkedin.com/in/kenneth-mcclean-b66362102) if you have any questions.
 
 
-
 <details>
 <summary><b>Atlassian<b/></summary>
 <a href = "https://github.com/KenMcClean/blog/wiki/Atlassian-Cloud-Authentication-With-Python">Authenticating Against Atlassian Cloud With Python</a>
@@ -16,7 +15,6 @@ Please send me a message [on LinkedIn](https://www.linkedin.com/in/kenneth-mccle
 <details>
 <summary><b>Confluence</b></summary>
 <a href = "https://github.com/KenMcClean/blog/wiki/Create-Confluence-Pages-From-a-CSV-File">Create Confluence Pages From a CSV With Python</a>
-
 </details>
 
 <details>
@@ -25,10 +23,17 @@ https://github.com/KenMcClean/blog/wiki/Epoch
 </details>
 
 <details>
-# Jira
-  ## Jira Cloud
-  ## Jira Server/Datacentre
-  https://github.com/KenMcClean/blog/wiki/Calculate-the-storage-usage-of-a-Jira-DC-Project-or-Individual-Issue
+<summary><b>Jira Cloud</b></summary>
+</details>
+
+<details>
+<summary><b>Jira Server/Datacentre</b></summary>
+<a href = "https://github.com/KenMcClean/blog/wiki/Calculate-the-storage-usage-of-a-Jira-DC-Project-or-Individual-Issue">Calculate the Size of Attachments in a Jira Project or Issue</a>
+
 
 </details>
+
+
+
+
 
