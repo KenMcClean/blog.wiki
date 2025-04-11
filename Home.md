@@ -18,6 +18,8 @@ https://github.com/KenMcClean/blog/wiki/Create-Confluence-Pages-From-a-CSV-File
 https://github.com/KenMcClean/blog/wiki/Epoch
 
 # Jira
+## Jira Cloud
+## Jira Server/Datacentre
 
 
 
