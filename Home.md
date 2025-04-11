@@ -8,6 +8,8 @@ Please send me a message [on LinkedIn](https://www.linkedin.com/in/kenneth-mccle
 
  - Ken
 
+<details>
+<summary>Tips for collapsed sections</summary>
 # Atlassian
 https://github.com/KenMcClean/blog/wiki/Atlassian-Cloud-Authentication-With-Python
 
@@ -23,5 +25,4 @@ https://github.com/KenMcClean/blog/wiki/Epoch
   https://github.com/KenMcClean/blog/wiki/Calculate-the-storage-usage-of-a-Jira-DC-Project-or-Individual-Issue
 
 
-
-
+</details>
