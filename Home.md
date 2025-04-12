@@ -23,7 +23,7 @@ The Jira and Confluence repositories contain a bunch of scripts that aren't capt
 </details>
 
 <details>
-<summary><b><ul>Jira (Cloud and On-Prem)</b></ul></summary>
+<summary><b><u>Jira (Cloud and On-Prem)</b></u></summary>
 <details>
 <summary><b>Jira Cloud</b></summary>
 </details>
