@@ -12,7 +12,8 @@
 <p class="">Please note that in order to connect to the Confluence server, you'll need to <a href="https://confluence.atlassian.com/enterprise/using-personal-access-tokens-1026032365.html">generate a Personal Access Token</a>.</p>
 <p class="">&nbsp;</p>
 
-<pre class=""><code class="language-python">import csv
+```python
+import csv
 import requests
 import json
 import html
@@ -109,7 +110,7 @@ for row in rows[1:]:
         logging.error(f'Failed to create Confluence page "{page_title}".')
         logging.error('Status code: %s', response.status_code)
         logging.error('Error: %s', response.text)
-</code></pre>
+```
 
 
 </div>
