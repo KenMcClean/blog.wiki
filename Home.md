@@ -6,11 +6,24 @@ Below you'll find the categories of the pages, as I add them. I'm still figuring
 
 The Jira and Confluence repositories contain a bunch of scripts that aren't captured within the Wiki (yet).
 
+
 <details>
-<Summary>Jira</summary>
-* Jira Cloud
+<summary><b><u>Jira (Cloud and On-Prem)</u></b></summary>
+
+<details>
+<summary>&nbsp;&nbsp;&nbsp;<b> - Jira Cloud</b></summary>
+<!-- content here -->
+</details>
+
+<details>
+<summary>&nbsp;&nbsp;&nbsp;<b> - Jira Server/Datacentre</b></summary>
+<a href="https://github.com/KenMcClean/blog/wiki/Calculate-the-storage-usage-of-a-Jira-DC-Project-or-Individual-Issue">
+Calculate the Size of Attachments in a Jira Project or Issue
+</a>
+</details>
 
 </details>
+
 
 
 
