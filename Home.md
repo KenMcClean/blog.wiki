@@ -6,7 +6,7 @@ Below you'll find the categories of the pages, as I add them. I'm still figuring
 
 The Jira and Confluence repositories contain a bunch of scripts that aren't captured within the Wiki (yet).
 
-Most recent post: <a href = "https://github.com/KenMcClean/blog/wiki/Mitigating-CORS-Errors-With-Custom-Jira-REST-API-Endpoints">Mitigating CORS Errors With Custom Jira REST API Endpoints</a><br>
+Most recent post: [The Efficacy of Gamification in Creating Online Communities](https://github.com/KenMcClean/blog/wiki/Blog-Post-%233-%E2%80%90-The-Efficacy-of-Gamification-in-Creating-Online-Communities)
 
 
 <details>
