@@ -11,9 +11,19 @@ The Jira and Confluence repositories contain a bunch of scripts that aren't capt
 <summary><b><u>Jira (Cloud and On-Prem)</u></b></summary>
 
 <details>
-<summary>&nbsp;&nbsp;&nbsp;<b> - Jira Cloud</b></summary>
-<!-- content here -->
+<summary><b>├─ Jira Cloud</b></summary>
+<!-- content -->
 </details>
+
+<details>
+<summary><b>└─ Jira Server/Datacentre</b></summary>
+<a href="https://github.com/KenMcClean/blog/wiki/Calculate-the-storage-usage-of-a-Jira-DC-Project-or-Individual-Issue">
+Calculate the Size of Attachments in a Jira Project or Issue
+</a>
+</details>
+
+</details>
+
 
 <details>
 <summary>&nbsp;&nbsp;&nbsp;<b> - Jira Server/Datacentre</b></summary>
