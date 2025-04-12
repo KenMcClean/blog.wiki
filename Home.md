@@ -33,6 +33,8 @@ Most recent post: <a href = "https://github.com/KenMcClean/blog/wiki/Blog-Post-%
 <details>
 <summary><b>   └─ Jira Server/Datacentre</b></summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Calculate-the-storage-usage-of-a-Jira-DC-Project-or-Individual-Issue">Calculate the Size of Attachments in a Jira Project or Issue</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Mitigating-CORS-Errors-With-Custom-Jira-REST-API-Endpoints">Mitigating CORS Errors With Custom Jira REST API Endpoints</a><br>
+
 
 </details>
 </details>
