@@ -6,7 +6,7 @@ Below you'll find the categories of the pages, as I add them. I'm still figuring
 
 The Jira and Confluence repositories contain a bunch of scripts that aren't captured within the Wiki (yet).
 
-Most recent post: <a href = "https://github.com/KenMcClean/blog/wiki/Blog-Post-%232-%E2%80%90-Styling-the-GitHub-Wiki">Blog Post #2 - Styling the Github Wiki</a>
+Most recent post: <a href = "https://github.com/KenMcClean/blog/wiki/Mitigating-CORS-Errors-With-Custom-Jira-REST-API-Endpoints">Mitigating CORS Errors With Custom Jira REST API Endpoints</a><br>
 
 
 <details>
