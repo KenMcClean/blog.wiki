@@ -20,7 +20,8 @@ The Jira and Confluence repositories contain a bunch of scripts that aren't capt
 
 <details>
 <summary><b>General Discussion</b></summary>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Epoch">Blog Post #1 - Epoch</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Blog-Post-%231-%E2%80%90-Epoch">Blog Post #1 - Epoch</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Blog-Post-%232-%E2%80%90-Styling-the-GitHub-Wiki">Blog Post #2 - Styling the Github Wiki</a>
 </details>
 
 <details>
