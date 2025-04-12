@@ -4,9 +4,7 @@ My primary interests are Python, REST APIs, the Atlassian stack, and the ever-de
 
 Below you'll find the categories of the pages, as I add them. I'm still figuring out a good way to organize and categorize everything.
 
-The Jira and Confluence repositories contain a bunch of scripts that aren't captured within the Wiki.
-
-Please send me a message [on LinkedIn](https://www.linkedin.com/in/kenneth-mcclean-b66362102) if you have any questions.
+The Jira and Confluence repositories contain a bunch of scripts that aren't captured within the Wiki (yet).
 
 
 <details>
