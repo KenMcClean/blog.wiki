@@ -10,17 +10,17 @@ The Jira and Confluence repositories contain a bunch of scripts that aren't capt
 
 <details>
 <summary><b>Atlassian<b/></summary>
-<a href = "https://github.com/KenMcClean/blog/wiki/Atlassian-Cloud-Authentication-With-Python">└─ Authenticating Against Atlassian Cloud With Python</a>
+└─ <a href = "https://github.com/KenMcClean/blog/wiki/Atlassian-Cloud-Authentication-With-Python">Authenticating Against Atlassian Cloud With Python</a>
 </details>
 
 <details>
 <summary><b>Confluence</b></summary>
-<a href = "https://github.com/KenMcClean/blog/wiki/Create-Confluence-Pages-From-a-CSV-File">Create Confluence Pages From a CSV With Python</a>
+└─ <a href = "https://github.com/KenMcClean/blog/wiki/Create-Confluence-Pages-From-a-CSV-File">Create Confluence Pages From a CSV With Python</a>
 </details>
 
 <details>
 <summary><b>General Discussion</b></summary>
-<a href = "https://github.com/KenMcClean/blog/wiki/Epoch">└─ Blog Post #1 - Epoch</a>
+└─ <a href = "https://github.com/KenMcClean/blog/wiki/Epoch">└─ Blog Post #1 - Epoch</a>
 </details>
 
 <details>
@@ -30,7 +30,7 @@ The Jira and Confluence repositories contain a bunch of scripts that aren't capt
 </details>
 <details>
 <summary><b>└─ Jira Server/Datacentre</b></summary>
-<a href = "https://github.com/KenMcClean/blog/wiki/Calculate-the-storage-usage-of-a-Jira-DC-Project-or-Individual-Issue">Calculate the Size of Attachments in a Jira Project or Issue</a>
+└─ <a href = "https://github.com/KenMcClean/blog/wiki/Calculate-the-storage-usage-of-a-Jira-DC-Project-or-Individual-Issue">Calculate the Size of Attachments in a Jira Project or Issue</a>
 </details>
 </details>
 
