@@ -16,3 +16,6 @@ Another great example of gamification is Reddit, and the upvote/downvote system.
 
 One of the challenges with any gamified system is the need to reward quality engagement, and not entice users to post slop.  The approach that Atlassian took in their forums is one solution; the idea that community members can reward each other, based on the merit of the engagement.   However, any system with rules is subject to abuse of those rules.  Reddit is inundated with bots that repost stolen content. Facebook is facing a deluge of AI-generated slop content.  Addressing these issues is highly challenging, and in some cases the platform in question may fully support the automated generation of content.
 
+In the age of AI-generated content, how can community moderators ensure that quality content is encouraged?  I believe the answer to this question is still emerging.  To simply throw open the floodgates to slop content is to subject otherwise-healthy communities to a downward spiral, an inverse feedback loop that drives away legitimate users in favour of ghosts in the machine.
+
+Today the zeitgeist is polymorphic. What final form emerges, and how human it will be, remains to be seen.
