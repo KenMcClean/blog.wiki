@@ -14,4 +14,5 @@ I feel it is important to balance gamification with professionalism. That is, th
 
 Another great example of gamification is Reddit, and the upvote/downvote system.  The points system was originally intended to give community members a way to indicate if they felt that a comment or post was of high quality.  Instead, the system has become part of a giant game of collecting points. There isn't even an end goal; the points don't earn anything, and there's no limit.  But the system results in a release of dopamine, and this imbues the user with a powerful incentive to continue engaging.  
 
-One of the challenges with any gamified system is the need to reward quality engagement, and not entice users to post slop.  
+One of the challenges with any gamified system is the need to reward quality engagement, and not entice users to post slop.  The approach that Atlassian took in their forums is one solution; the idea that community members can reward each other, based on the merit of the engagement.   However, any system with rules is subject to abuse of those rules.  Reddit is inundated with bots that repost stolen content. Facebook is facing a deluge of AI-generated slop content.  Addressing these issues is highly challenging, and in some cases the platform in question may fully support the automated generation of content.
+
