@@ -10,17 +10,17 @@ The Jira and Confluence repositories contain a bunch of scripts that aren't capt
 
 <details>
 <summary><b>Atlassian<b/></summary>
-└─ <a href = "https://github.com/KenMcClean/blog/wiki/Atlassian-Cloud-Authentication-With-Python">Authenticating Against Atlassian Cloud With Python</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Atlassian-Cloud-Authentication-With-Python">Authenticating Against Atlassian Cloud With Python</a>
 </details>
 
 <details>
 <summary><b>Confluence</b></summary>
-└─ <a href = "https://github.com/KenMcClean/blog/wiki/Create-Confluence-Pages-From-a-CSV-File">Create Confluence Pages From a CSV With Python</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Create-Confluence-Pages-From-a-CSV-File">Create Confluence Pages From a CSV With Python</a>
 </details>
 
 <details>
 <summary><b>General Discussion</b></summary>
-└─ <a href = "https://github.com/KenMcClean/blog/wiki/Epoch">Blog Post #1 - Epoch</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Epoch">Blog Post #1 - Epoch</a>
 </details>
 
 <details>
