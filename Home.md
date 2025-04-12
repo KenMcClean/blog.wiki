@@ -6,8 +6,12 @@ Below you'll find the categories of the pages, as I add them. I'm still figuring
 
 The Jira and Confluence repositories contain a bunch of scripts that aren't captured within the Wiki (yet).
 
+<details>
+<Summary>Jira</summary>
+* Jira Cloud
 
-    * Jira Cloud
+</details>
+
 
 
 <details>
