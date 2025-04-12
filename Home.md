@@ -7,35 +7,6 @@ Below you'll find the categories of the pages, as I add them. I'm still figuring
 The Jira and Confluence repositories contain a bunch of scripts that aren't captured within the Wiki (yet).
 
 
-<details>
-<summary><b><u>Jira (Cloud and On-Prem)</u></b></summary>
-
-<details>
-<summary><b>├─ Jira Cloud</b></summary>
-<!-- content -->
-</details>
-
-<details>
-<summary><b>└─ Jira Server/Datacentre</b></summary>
-<a href="https://github.com/KenMcClean/blog/wiki/Calculate-the-storage-usage-of-a-Jira-DC-Project-or-Individual-Issue">
-Calculate the Size of Attachments in a Jira Project or Issue
-</a>
-</details>
-
-</details>
-
-
-<details>
-<summary>&nbsp;&nbsp;&nbsp;<b> - Jira Server/Datacentre</b></summary>
-<a href="https://github.com/KenMcClean/blog/wiki/Calculate-the-storage-usage-of-a-Jira-DC-Project-or-Individual-Issue">
-Calculate the Size of Attachments in a Jira Project or Issue
-</a>
-</details>
-
-</details>
-
-
-
 
 <details>
 <summary><b>Atlassian<b/></summary>
@@ -55,10 +26,10 @@ Calculate the Size of Attachments in a Jira Project or Issue
 <details>
 <summary><b><u>Jira (Cloud and On-Prem)</b></u></summary>
 <details>
-<summary><b> - Jira Cloud</b></summary>
+<summary><b>└─ Jira Cloud</b></summary>
 </details>
 <details>
-<summary><b> - Jira Server/Datacentre</b></summary>
+<summary><b>└─ Jira Server/Datacentre</b></summary>
 <a href = "https://github.com/KenMcClean/blog/wiki/Calculate-the-storage-usage-of-a-Jira-DC-Project-or-Individual-Issue">Calculate the Size of Attachments in a Jira Project or Issue</a>
 </details>
 </details>
