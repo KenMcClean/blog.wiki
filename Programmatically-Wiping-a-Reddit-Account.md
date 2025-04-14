@@ -13,6 +13,7 @@
  	<li>It retrieves the account history of the user from Reddit. This isn't an API that returns nicely formatted JSON, but is instead an ugly HTML page.</li>
  	<li>It formats the HTML and parses it for comment or post IDs.&nbsp; Comment IDs start with <em>t1</em>, post IDs start with <em>t3</em>.</li>
  	<li>Using the list of conent IDs, it submits each of those IDs in turn to the Shreddit API endpoint. The API endpoint for each is the same, but the "operation" parameter changes.</li>
+<li>It overwrites each comment with gibberish, before destroying it.</li>
  	<li>So long as there are items in the element_ids list, it loops and destroys.</li>
 </ol>
 
@@ -20,12 +21,12 @@
 In practice, Reddit's API is an ugly resource, and the script usually has to run a bunch of times in order to delete everything. It does work, though.  
 
 ```python
-#Wipes the post and comment history of a Reddit user
-#You're allowed to want to be forgotten
-
 import requests
 from bs4 import BeautifulSoup
 import browser_cookie3
+import time
+import random
+import string
 
 # Fetch cookies from Firefox
 firefox_cookies = browser_cookie3.firefox()
@@ -33,8 +34,8 @@ firefox_cookies = browser_cookie3.firefox()
 # Define the domain for which you need cookies
 domain = ".reddit.com"
 
-# Define the target reddit username
-reddit_username = "<YOUR USERNAME>"
+# Define the target Reddit username
+reddit_username = ""
 
 reddit_session_cookie = ""
 csrf_token_cookie = ""
@@ -56,7 +57,7 @@ headers = {
     'Cookie': exp_cookie,
 }
 
-# Send an HTTP GET request, to return the list of posts and comments
+# Send an HTTP GET request to return the list of posts and comments
 response = requests.get(url, headers=headers)
 
 # Parse the HTML response with BeautifulSoup
@@ -66,64 +67,78 @@ soup = BeautifulSoup(response.text, 'html.parser')
 elements = soup.find_all(attrs={'thing-id': True})
 
 
+x = 0
+while x <= 20:
+    x += 1
+    if elements:
+        comment_ids = [element['thing-id'] for element in elements]
 
-if elements:
-    comment_ids = [element['thing-id'] for element in elements]
+        while comment_ids:
+            time.sleep(1)
+            print(f"{len(comment_ids)} remaining.")
+
+            comment_ids = set(comment_ids)
+            comment_ids = list(comment_ids)
+
+            url = 'https://www.reddit.com/svc/shreddit/graphql'
+            headers = {
+                'Accept': 'application/json',
+                'Accept-Language': 'en-US,en;q=0.5',
+                'Content-Type': 'application/json',
+                'Cookie': exp_cookie,
+            }
+
+            for comment in comment_ids:
+
+                length = random.randint(5, 25)  # Random length between 5 and 25
+                characters = string.ascii_letters + string.digits  # All letters and digits
+                random_string = ''.join(random.choice(characters) for _ in range(length))
 
 
-    while(comment_ids):
-        # Create a list of content IDs
-        print(f"{len(comment_ids)}")
+                if comment.startswith("t1"):  # Comment
+                    # Step 1: Overwrite the comment
+                    overwrite_data = {
+                        "operation": "UpdateComment",
+                        "variables": {
+                            "input": {
+                                "commentId": comment,
+                                "content": {"markdown": f"{random_string}"}
+                            }
+                        },
+                        "csrf_token": csrf_token_cookie
+                    }
+                    overwrite_response = requests.post(url, headers=headers, json=overwrite_data)
+                    print(f"Overwrite response for {comment}: {overwrite_response.json()}")
 
-        comment_ids = set(comment_ids)
-        comment_ids = list(comment_ids)
-        # Select only unique content ID values by converting first to a set, then back to a list
+                    time.sleep(1)  # Delay between overwrite and delete
 
-        url = 'https://www.reddit.com/svc/shreddit/graphql'
-        headers = {
-            'Accept': 'application/json',
-            'Accept-Language': 'en-US,en;q=0.5',
+                    # Step 2: Delete the comment
+                    delete_data = {
+                        "operation": "DeleteComment",
+                        "variables": {
+                            "input": {
+                                "commentId": comment
+                            }
+                        },
+                        "csrf_token": csrf_token_cookie
+                    }
+                    delete_response = requests.post(url, headers=headers, json=delete_data)
+                    print(f"Delete response for {comment}: {delete_response.json()}")
+                    comment_ids.remove(comment)
 
-            'Content-Type': 'application/json',
-            'Cookie': exp_cookie,
-        }
-
-        # Content that starts with t1 is a comment
-        # Content that starts with t3 is a post
-        # The JSON for each is different, so they have to be handled differently
-        for comment in comment_ids:
-            if comment.__contains__("t1"):
-
-                data = {
-                    "operation": "DeleteComment",
-                    "variables": {
-                        "input": {
-                            "commentId": f"{comment}"
-                        }
-                    },
-                    "csrf_token": csrf_token_cookie
-                }
-                comment_ids.remove(comment)
-
-            elif comment.__contains__("t3"):
-                data = {
-                    "operation": "DeletePost",
-                    "variables": {
-                        "input": {
-                            "postId": f"{comment}"
-                        }
-                    },
-                    "csrf_token": csrf_token_cookie
-                }
-                comment_ids.remove(comment)
-
-            response = requests.post(url, headers=headers, json=data)
-
-            try:
-                # Print the response, catch any errors resulting from the response not being JSON-formatted
-                print(f"Comment id: {comment} - {response.json()}")
-            except Exception as e:
-                print(f"Error processing comment '{comment} - {e}")
-else:
-    print("Reached the end of the content")
+                elif comment.startswith("t3"):  # Post
+                    delete_data = {
+                        "operation": "DeletePost",
+                        "variables": {
+                            "input": {
+                                "postId": comment
+                            }
+                        },
+                        "csrf_token": csrf_token_cookie
+                    }
+                    delete_response = requests.post(url, headers=headers, json=delete_data)
+                    print(f"Delete response for {comment}: {delete_response.json()}")
+                    comment_ids.remove(comment)
+    else:
+        print("Reached the end of the content.")
 ```
