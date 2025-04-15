@@ -6,7 +6,7 @@ Below you'll find the categories of the pages, as I add them. I'm still figuring
 
 The Jira and Confluence repositories contain a bunch of scripts that aren't captured within the Wiki (yet).
 
-Most recent post: [Programmatically Wiping a Reddit Account](https://github.com/KenMcClean/blog/wiki/Programmatically-Wiping-a-Reddit-Account)
+Most recent post: <a href = "https://github.com/KenMcClean/blog/wiki/A-Brief-Primer-on-Macro-IDs">A Brief Primer on Confluence Macro IDs</a>
 
 
 <details>
@@ -16,7 +16,8 @@ Most recent post: [Programmatically Wiping a Reddit Account](https://github.com/
 
 <details>
 <summary><b><u>Confluence</b></u></summary>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Create-Confluence-Pages-From-a-CSV-File">Create Confluence Pages From a CSV With Python</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Create-Confluence-Pages-From-a-CSV-File">Create Confluence Pages From a CSV With Python</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/A-Brief-Primer-on-Macro-IDs">A Brief Primer on Confluence Macro IDs</a>
 </details>
 
 <details>
