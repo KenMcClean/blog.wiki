@@ -17,7 +17,8 @@ Most recent post: <a href = "https://github.com/KenMcClean/blog/wiki/A-Brief-Pri
 <details>
 <summary><b><u>Confluence</b></u></summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Create-Confluence-Pages-From-a-CSV-File">Create Confluence Pages From a CSV With Python</a><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/A-Brief-Primer-on-Macro-IDs">A Brief Primer on Confluence Macro IDs</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/A-Brief-Primer-on-Macro-IDs">A Brief Primer on Confluence Macro IDs</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Confluence-Meta%E2%80%90Macros-and-the-Joy-of-Being-Organized">Confluence Meta Macros and the Joy of Being Organized</a>
 </details>
 
 <details>
