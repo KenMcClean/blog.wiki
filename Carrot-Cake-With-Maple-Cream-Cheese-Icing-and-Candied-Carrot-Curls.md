@@ -2,11 +2,11 @@
 
 This recipe for carrot cake is adapted from the "World's Best Carrot Cake" recipe [on Norine's Nest](https://www.norinesnest.com/worlds-best-carrot-cake/).
 
-There are three pieces to this cake: the cake itself, the icing, and the candied carrot curls.
+There are three pieces to this cake: the cake itself, the icing, and the candied carrot curls.  
 
+The spices in the cake are completely up to you.  Don't like nutmeg? Don't add it!   This cake does well when it's heavily spiced, though.
 
 ***
-
 
 # Carrot Cake
 
