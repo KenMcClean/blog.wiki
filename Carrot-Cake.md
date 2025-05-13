@@ -111,4 +111,7 @@ There are three pieces to this cake: the cake itself, the icing, and the candied
 * Slide the curl off onto a plate
 * Repeat with remaining strips
 
-
+# Finish
+* After the cake has cooled, ice it with the cream cheese icing
+* Decorate with walnuts, carrot curls, toasted coconut, etc
+* Consume
