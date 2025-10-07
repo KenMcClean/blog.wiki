@@ -22,12 +22,6 @@ Most recent post: <a href = "https://github.com/KenMcClean/blog/wiki/A-Brief-Pri
 </details>
 
 <details>
-<summary><b><u>Dead Internet</b></u></summary>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Programmatically-Wiping-a-Reddit-Account">Programmatically Wiping a Reddit Account</a>
-</details>
-
-
-<details>
 <summary><b><u>General Discussion</u></b></summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Blog-Post-%231-%E2%80%90-Epoch">Blog Post #1 - Epoch</a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Blog-Post-%232-%E2%80%90-Styling-the-GitHub-Wiki">Blog Post #2 - Styling the Github Wiki</a><br>
