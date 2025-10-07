@@ -10,18 +10,6 @@ Most recent post: <a href = "https://github.com/KenMcClean/blog/wiki/A-Brief-Pri
 
 
 <details>
-<summary><u><b>Atlassian<b/></u></summary>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Atlassian-Cloud-Authentication-With-Python">Authenticating Against Atlassian Cloud With Python</a>
-</details>
-
-<details>
-<summary><b><u>Confluence</b></u></summary>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Create-Confluence-Pages-From-a-CSV-File">Create Confluence Pages From a CSV With Python</a><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/A-Brief-Primer-on-Macro-IDs">A Brief Primer on Confluence Macro IDs</a><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Confluence-Meta%E2%80%90Macros-and-the-Joy-of-Being-Organized">Confluence Meta Macros and the Joy of Being Organized</a>
-</details>
-
-<details>
 <summary><b><u>General Discussion</u></b></summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Blog-Post-%231-%E2%80%90-Epoch">Blog Post #1 - Epoch</a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Blog-Post-%232-%E2%80%90-Styling-the-GitHub-Wiki">Blog Post #2 - Styling the Github Wiki</a><br>
