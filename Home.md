@@ -8,11 +8,3 @@ Below you'll find the categories of the pages, as I add them. I'm still figuring
 
 
 
-<details>
-<summary><b><u>General Discussion</u></b></summary>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Blog-Post-%231-%E2%80%90-Epoch">Blog Post #1 - Epoch</a><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Blog-Post-%232-%E2%80%90-Styling-the-GitHub-Wiki">Blog Post #2 - Styling the Github Wiki</a><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href = "https://github.com/KenMcClean/blog/wiki/Blog-Post-%233-%E2%80%90-The-Efficacy-of-Gamification-in-Creating-Online-Communities">Blog Post #3 ‐ The Efficacy of Gamification in Creating Online Communities</a>
-
-</details>
-
