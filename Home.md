@@ -4,7 +4,7 @@ My primary interests are Python, REST APIs, and the ever-devolving state of the 
 
 Below you'll find the categories of the pages, as I add them. I'm still figuring out a good way to organize and categorize everything.
 
-The Jira and Confluence repositories contain a bunch of scripts that aren't captured within the Wiki.  I no longer work with the Atlassian stack, so they'll likely never be migrated.
+I no longer work with the Atlassian stack, and have removed all content relating to that platform.
 
 Most recent post: <a href = "https://github.com/KenMcClean/blog/wiki/A-Brief-Primer-on-Macro-IDs">A Brief Primer on Confluence Macro IDs</a>
 
